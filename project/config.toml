@@ -1,0 +1,10 @@
+project_location = "/Users/marekkosciesza/python/Nencki-python-course/project"
+
+[data_location]
+rat1 = "/Users/marekkosciesza/python/Nencki-python-course/rat_1"
+rat2 = "/Users/marekkosciesza/python/Nencki-python-course/rat_2"
+
+[metrics_thresholds]
+isi_violations = 0.5
+amplitude_cutoff = 0.1
+presence_ratio = 0.9
